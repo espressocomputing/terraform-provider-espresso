@@ -1,6 +1,6 @@
 # Espresso Provider
 
-The Espresso provider manages Espresso accounts, Snowflake and Databricks credentials, and Warehouse Agent settings.
+The Espresso provider manages Espresso accounts, Snowflake and Databricks credentials, Warehouse Agent settings, and Snowflake Nitro routing.
 
 ## Example Usage
 
