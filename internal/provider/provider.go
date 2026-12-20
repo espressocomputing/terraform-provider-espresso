@@ -184,6 +184,8 @@ func New() *schema.Provider {
 			"api_key":  {Type: schema.TypeString, Optional: true, Sensitive: true, DefaultFunc: schema.EnvDefaultFunc("ESPRESSO_API_KEY", nil), ValidateFunc: validation.StringIsNotEmpty},
 		},
 		ResourcesMap: map[string]*schema.Resource{
+			"espresso_snowflake_nitro":       nitroResource(),
+			"espresso_snowflake_nitro_setup": nitroSetupResource(),
 			"espresso_account": managed([4]operation{createOrAdoptAccount, readAccount, updateAccount, noop}, map[string]*schema.Schema{
 				"slug": {Type: schema.TypeString, Required: true, ForceNew: true, DiffSuppressFunc: func(_ string, old string, new string, data *schema.ResourceData) bool {
 					return old == canonicalAccountSlug(new, data.Get("product").(string))

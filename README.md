@@ -1,6 +1,6 @@
 # Espresso Terraform provider
 
-Manage Espresso accounts, Snowflake and Databricks credentials, and Warehouse Agent settings with Terraform.
+Manage Espresso accounts, Snowflake and Databricks credentials, Warehouse Agent settings, and Snowflake Nitro routing with Terraform.
 
 ## Using the provider
 
